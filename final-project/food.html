@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover ten traditional dishes from Fuzhou.">
+    <title>Food Guide | A Taste of Fuzhou</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header id="top">
+        <div class="container navigation">
+            <a href="index.html" class="logo">
+                <span lang="zh">福</span>
+                A Taste of Fuzhou
+            </a>
+            <button id="menu-button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="menu">
+                ☰
+            </button>
+            <nav id="menu" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="food.html" aria-current="page">
+                    Food Guide
+                </a>
+                <a href="discover.html">Find Your Dish</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container page-heading">
+            <h1>What to Eat in Fuzhou</h1>
+            <p>
+                Ten local favorites, from street food to traditional desserts.
+            </p>
+            <nav class="category-links" aria-label="Food categories">
+                <a href="#street-food" class="outline-button">Street Food</a>
+                <a href="#main-dishes" class="outline-button">Main Dishes</a>
+                <a href="#desserts" class="outline-button">Desserts</a>
+            </nav>
+        </section>
+
+        <section class="food-section" id="street-food">
+            <div class="container">
+                <h2>Street Food</h2>
+                <div class="food-grid">
+                    <article class="card" id="fish-ball">
+                        <img src="images/fish-ball.jpg"
+                             srcset="images/fish-ball@2x.jpg 2x"
+                             width="640"
+                             height="480"
+                             alt="Fish balls in a white bowl with scallions and a soup spoon">
+                        <div class="card-text">
+                            <h3>Fuzhou Fish Balls</h3>
+                            <p lang="zh">鱼丸</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Fish paste, minced pork, starch and broth.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Bouncy outside with a juicy center.
+                            </p>
+                            <p class="description">
+                                Fuzhou fish balls are known for their pork filling. Split
+                                one open with your spoon and let the juices mix with the
+                                broth.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="rouyan">
+                        <img src="images/rouyan.jpg"
+                             srcset="images/rouyan@2x.jpg 2x"
+                             width="640"
+                             height="480"
+                             alt="A shallow bowl of folded rouyan dumplings with fresh herbs">
+                        <div class="card-text">
+                            <h3>Rouyan - Pork Dumplings</h3>
+                            <p lang="zh">肉燕</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Pork, sweet potato starch, minced meat and broth.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Silky folds around a tender filling.
+                            </p>
+                            <p class="description">
+                                To make it, cooks pound lean pork into a
+                                 paste and roll it out with sweet potato
+                                starch.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="oyster-cake">
+                        <img src="images/oyster-cake.jpg"
+                             srcset="images/oyster-cake@2x.jpg 2x"
+                             width="640"
+                             height="406"
+                             loading="lazy"
+                             alt="Three round, golden oyster cakes on a plate with a purple orchid">
+                        <div class="card-text">
+                            <h3>Oyster Cakes</h3>
+                            <p lang="zh">海蛎饼</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Oysters, pork, vegetables, rice and soybean batter.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Crispy outside and savory inside.
+                            </p>
+                            <p class="description">
+                                Oyster cakes are best enjoyed while they are still hot.
+                                Bite through the thin crust to reach the juicy filling.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="dingbianhu">
+                        <img src="images/dingbianhu.jpg"
+                             srcset="images/dingbianhu@2x.jpg 2x"
+                             width="640"
+                             height="427"
+                             loading="lazy"
+                             alt="Soft folds of rice batter and shrimp in a green bowl of soup">
+                        <div class="card-text">
+                            <h3>Dingbianhu - Rice Flake Soup</h3>
+                            <p lang="zh">锅边糊</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Rice batter, seafood broth, shrimp and greens.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Soft, slippery rice sheets in a light broth.
+                            </p>
+                            <p class="description">
+                                The name comes from the edge of the wok. A cook pours rice
+                                batter around the hot sides, then scrapes the thin sheets
+                                into the soup.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <a href="#top" class="back">Back to top ↑</a>
+            </div>
+        </section>
+
+        <section class="food-section" id="main-dishes">
+            <div class="container">
+                <h2>Main Dishes</h2>
+                <div class="food-grid">
+                    <article class="card" id="lychee-pork">
+                        <img src="images/lychee-pork.jpg"
+                             srcset="images/lychee-pork@2x.jpg 2x"
+                             width="640"
+                             height="427"
+                             loading="lazy"
+                             alt="Bite-sized pieces of fried pork coated in a glossy red sauce">
+                        <div class="card-text">
+                            <h3>Lychee Pork</h3>
+                            <p lang="zh">荔枝肉</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Pork, starch, vinegar and sugar.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Crisp edges under a sweet and sour glaze.
+                            </p>
+                            <p class="description">
+                                Shallow cuts make the pork curl as it fries. The little
+                                ridges catch the sauce and give each piece the shape of a
+                                lychee.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="buddha">
+                        <img src="images/buddha.jpg"
+                             srcset="images/buddha@2x.jpg 2x"
+                             width="640"
+                             height="461"
+                             loading="lazy"
+                             alt="A brown ceramic jar filled with a dark stew and mushrooms">
+                        <div class="card-text">
+                            <h3>Buddha Jumps Over the Wall</h3>
+                            <p lang="zh">佛跳墙</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Abalone, sea cucumber, chicken, mushrooms and stock.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Rich broth with tender pieces of seafood and meat.
+                            </p>
+                            <p class="description">
+                                One of Fuzhou's most famous dishes. It 
+                                brings together a variety of seafood
+                                and meats, slowly simmered for hours to create
+                                a rich and flavorful broth. 
+                                Legend has it that the aroma of this dish was
+                                so irresistible that even a Buddhist monk would
+                                jump over a wall to taste it.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="banmian">
+                        <img src="images/banmian.jpg"
+                             srcset="images/banmian@2x.jpg 2x"
+                             width="640"
+                             height="427"
+                             loading="lazy"
+                             alt="Peanut noodles served alongside a bowl of bianrou dumpling soup">
+                        <div class="card-text">
+                            <h3>Peanut Butter Noodles</h3>
+                            <p lang="zh">拌面</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Wheat noodles, peanut sauce and scallions.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Smooth noodles coated in peanut sauce, paired with a light
+                                dumpling soup.
+                            </p>
+                            <p class="description">
+                                Stir the noodles as soon as they arrive so the sauce coats
+                                every strand. The dumplings served alongside them are
+                                called bianrou.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="laohua">
+                        <img src="images/laohua.jpg"
+                             srcset="images/laohua@2x.jpg 2x"
+                             width="640"
+                             height="478"
+                             loading="lazy"
+                             alt="Fine rice vermicelli in broth with scallions and slices of meat">
+                        <div class="card-text">
+                            <h3>Fuzhou Rice Vermicelli Soup</h3>
+                            <p lang="zh">捞化</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Xinghua rice vermicelli, broth, scallions and a choice of
+                                toppings. 
+                                I prefer oysters, pig liver, duck blood, and some vegetables.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Fine, soft noodles in a savory broth.
+                            </p>
+                            <p class="description">
+                                The “hua” in laohua comes from Xinghua, the name of the
+                                rice noodles.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <a href="#top" class="back">Back to top ↑</a>
+            </div>
+        </section>
+
+        <section class="food-section" id="desserts">
+            <div class="container">
+                <h2>Desserts</h2>
+                <div class="food-grid">
+                    <article class="card" id="taro-paste">
+                        <img src="images/taro-paste.jpg"
+                             srcset="images/taro-paste@2x.jpg 2x"
+                             width="640"
+                             height="658"
+                             loading="lazy"
+                             alt="A bowl of smooth taro paste sprinkled with sesame seeds">
+                        <div class="card-text">
+                            <h3>Sweet Taro Paste</h3>
+                            <p lang="zh">芋泥</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Taro, sugar and cooking fat.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Smooth, thick and sweet.
+                            </p>
+                            <p class="description">
+                                Taro paste is traditionally served warm at the end of a
+                                banquet. A small spoonful goes a long way.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card" id="peanut-soup">
+                        <img src="images/peanut-soup.jpg"
+                             srcset="images/peanut-soup@2x.jpg 2x"
+                             width="540"
+                             height="540"
+                             loading="lazy"
+                             alt="A porcelain spoon lifting tender peanuts out of sweet peanut soup">
+                        <div class="card-text">
+                            <h3>Sweet Peanut Soup</h3>
+                            <p lang="zh">花生汤</p>
+                            <p>
+                                <strong>Ingredients:</strong>
+                                Peanuts, water and sugar.
+                            </p>
+                            <p>
+                                <strong>Taste &amp; Texture:</strong>
+                                Soft peanuts in a sweet broth.
+                            </p>
+                            <p class="description">
+                                A simple dessert that can be enjoyed warm or cold. The
+                                peanuts cook until it can be pressed apart with the back
+                                of a spoon. My younger brother and my mother love it.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <a href="#top" class="back">Back to top ↑</a>
+            </div>
+        </section>
+
+        <section class="container credits" id="credits">
+            <h2>Image &amp; Video Credits</h2>
+            <p>
+                The following photographs were resized and compressed for this guide.
+                The Wikimedia Commons photos are shared under
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+            </p>
+            <ul>
+                <li>
+                    N509FZ —
+                    <a href="https://commons.wikimedia.org/wiki/File:Fuzhou_fishballs_and_miscellaneous_(20150810183946).JPG">Fish balls</a>,
+                    <a href="https://commons.wikimedia.org/wiki/File:Diāng-biĕng-gù_with_seafood_in_Fuzhou_(20200927131715).jpg">Dingbianhu</a>,
+                    <a href="https://commons.wikimedia.org/wiki/File:Lychee_Pork_at_a_restaurant_in_Fuzhou_(20250127172026).jpg">Lychee pork</a>,
+                    <a href="https://commons.wikimedia.org/wiki/File:Buddha_jumps_over_the_wall_at_Jingrong_(20161203135907).jpg">Buddha Jumps Over the Wall</a>,
+                    <a href="https://commons.wikimedia.org/wiki/File:Banmian_and_Bianrou_at_a_restaurant_in_Jingxi_Houyu,_Fuzhou_(20250126091454).jpg">Banmian and bianrou</a>,
+                    <a href="https://commons.wikimedia.org/wiki/File:Laohua_(20141018180140).JPG">Laohua</a>.
+                </li>
+                <li>
+                    Lennartbj —
+                    <a href="https://commons.wikimedia.org/wiki/File:Fuzhou_Three_Lanes_and_Seven_Alleys_Mainstreet.jpg">Nanhou Street at night</a>.
+                </li>
+                <li>
+                    JULIANISME —
+                    <a href="https://commons.wikimedia.org/wiki/File:North_Gate_of_Nanhou_Jie,_Sanfang_Qixiang_20230825.jpg">North gate of Nanhou Street</a>.
+                </li>
+                <li>
+                    Yumeto —
+                    <a href="https://commons.wikimedia.org/wiki/File:20260323_Rouyan.jpg">Rouyan</a>.
+                </li>
+                <li>
+                    <span lang="zh">三猎</span> —
+                    <a href="https://commons.wikimedia.org/wiki/File:芋泥.jpg">Taro paste</a>.
+                </li>
+            </ul>
+            <p>
+                Other photographs —
+                <a href="https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/mcpx/202209/t20220908_5989240.htm">Oyster cakes, Fujian Department of Commerce</a>
+                and <a href="https://www.sohu.com/a/912221892_121123743">peanut soup, Shangxiahang food guide on Sohu</a>.
+            </p>
+            <p id="video-credit">
+                Video and English subtitles —
+                <a href="https://commons.wikimedia.org/wiki/File:福州蠔餅.webm">Fu Zhou Poh Hwa Oyster Cake</a>
+                by SETHLUI.com, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+                The clip was shortened and converted to MP4. The transcript follows the subtitles.
+            </p>
+            <a href="#top" class="back">Back to top ↑</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <strong>A Taste of Fuzhou</strong>
+            <nav aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="food.html" aria-current="page">
+                    Food Guide
+                </a>
+                <a href="discover.html">Find Your Dish</a>
+            </nav>
+            <p>© 2026 Langtian Jiang</p>
+            <a href="food.html#credits">Image &amp; video credits</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Take a short quiz to discover your favorite Fuzhou dish.">
+    <title>Find Your Dish | A Taste of Fuzhou</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header id="top">
+        <div class="container navigation">
+            <a href="index.html" class="logo">
+                <span lang="zh">福</span>
+                A Taste of Fuzhou
+            </a>
+            <button id="menu-button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="menu">
+                ☰
+            </button>
+            <nav id="menu" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a href="food.html">Food Guide</a>
+                <a href="discover.html" aria-current="page">
+                    Find Your Dish
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container quiz-layout">
+            <section>
+                <h1>What Should You Try in Fuzhou?</h1>
+                <form id="quiz">
+                    <fieldset>
+                        <legend>Q1. What flavor do you prefer?</legend>
+                        <div class="choices">
+                            <label>
+                                <input type="radio" name="flavor"
+                                       value="sweet" required>
+                                Sweet
+                            </label>
+                            <label>
+                                <input type="radio" name="flavor"
+                                       value="savory" required>
+                                Savory
+                            </label>
+                            <label>
+                                <input type="radio" name="flavor"
+                                       value="sweet-sour" required>
+                                Sweet and Sour
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Q2. What texture do you enjoy?</legend>
+                        <div class="choices">
+                            <label>
+                                <input type="radio" name="texture"
+                                       value="crispy" required>
+                                Crispy
+                            </label>
+                            <label>
+                                <input type="radio" name="texture"
+                                       value="soft" required>
+                                Soft
+                            </label>
+                            <label>
+                                <input type="radio" name="texture"
+                                       value="chewy" required>
+                                Chewy
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Q3. What are you looking for?</legend>
+                        <div class="choices">
+                            <label>
+                                <input type="radio" name="meal"
+                                       value="snack" required>
+                                A light snack
+                            </label>
+                            <label>
+                                <input type="radio" name="meal"
+                                       value="main" required>
+                                A full meal
+                            </label>
+                            <label>
+                                <input type="radio" name="meal"
+                                       value="dessert" required>
+                                A dessert
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="button">
+                        Find My Dish
+                    </button>
+                </form>
+            </section>
+
+            <section id="result" tabindex="-1" aria-labelledby="result-title" hidden>
+                <h2 id="result-title">Your Recommendation</h2>
+                <article class="card">
+                    <img id="dish-image"
+                         src="images/oyster-cake.jpg"
+                         srcset="images/oyster-cake@2x.jpg 2x"
+                         width="640"
+                         height="406"
+                         alt="Three golden oyster cakes with a purple orchid">
+                    <div class="card-text">
+                        <h3>
+                            <span id="dish-name">Oyster Cakes</span>
+                            <span id="dish-chinese" lang="zh">海蛎饼</span>
+                        </h3>
+                        <h4 id="reason">Why we picked this for you</h4>
+                        <p id="dish-description"></p>
+                        <div class="result-buttons">
+                            <a href="food.html#oyster-cake"
+                               id="dish-link" class="button">
+                                Learn More
+                            </a>
+                            <button type="button" id="reset" class="outline-button">
+                                Try Again
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+
+        <section class="surprise">
+            <div class="container">
+                <h2>Can't decide?</h2>
+                <p>Skip the quiz and get a random dish.</p>
+                <button type="button" id="random" class="outline-button">
+                    Surprise Me
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <strong>A Taste of Fuzhou</strong>
+            <nav aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="food.html">Food Guide</a>
+                <a href="discover.html" aria-current="page">
+                    Find Your Dish
+                </a>
+            </nav>
+            <p>© 2026 Langtian Jiang</p>
+            <a href="food.html#credits">Image &amp; video credits</a>
+        </div>
+    </footer>
+</body>
+</html>

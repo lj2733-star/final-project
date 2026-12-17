@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore traditional food and local flavors from Fuzhou, China.">
+    <title>A Taste of Fuzhou | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header id="top">
+        <div class="container navigation">
+            <a href="index.html" class="logo">
+                <span lang="zh">福</span>
+                A Taste of Fuzhou
+            </a>
+            <button id="menu-button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="menu">
+                ☰
+            </button>
+            <nav id="menu" aria-label="Main">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="food.html">Food Guide</a>
+                <a href="discover.html">Find Your Dish</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <picture>
+                <source media="(min-width: 961px)" srcset="images/hero@2x.jpg">
+                <img src="images/hero.jpg"
+                     srcset="images/hero@2x.jpg 2x"
+                     width="960"
+                     height="720"
+                     alt="Red lanterns lighting the shops along Nanhou Street at night">
+            </picture>
+            <div class="container">
+                <div class="hero-text">
+                    <h1>A Taste of Fuzhou</h1>
+                    <p>Discover the flavors of my hometown.</p>
+                    <a href="food.html" class="button">
+                        Explore the Food →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container introduction">
+            <img src="images/fuzhou.jpg"
+                 srcset="images/fuzhou@2x.jpg 2x"
+                 width="640"
+                 height="480"
+                 alt="The entrance to Nanhou Street in the Three Lanes and Seven Alleys district">
+            <div>
+                <h2>Welcome to Fuzhou</h2>
+                <p>
+                    Located on the southeastern coast of China,
+                    Fuzhou is the capital of Fujian Province.
+                    The stone gate in the photo is the entrance
+                    to Nanhou Street in Three Lanes and Seven Alleys.
+                </p>
+                <p>
+                    From freshly made fish balls to sweet taro
+                    paste, explore ten dishes from my hometown.
+                </p>
+            </div>
+        </section>
+
+        <section class="story">
+            <div class="container story-content">
+                <div>
+                    <h2>A Taste of Home</h2>
+                    <p>
+                        Among the many street foods in Fuzhou,
+                        oyster cakes are especially memorable.
+                        Their crispy exterior and savory filling
+                        make them a popular local snack.
+                    </p>
+                    <p>
+                        Watch how a Fuzhou oyster cake takes shape at
+                        a stall in Singapore (many people from fuzhou works there). 
+                        The cook builds it one
+                        layer at a time in a small round ladle.
+                    </p>
+                    <details>
+                        <summary>Read the video transcript</summary>
+                        <p>
+                            Firstly, we put the batter. Followed by pork,
+                            oyster, prawn and celery. Add another layer of
+                            batter and finish it with peanuts on top.
+                        </p>
+                        <p>
+                            We use tiger prawns that are freshly bought from
+                            the market. And the oysters are bought from
+                            wholesalers and distributors. They are oysters
+                            from Korea.
+                        </p>
+                        <p>
+                            We use soybean to blend our batter, we add powder
+                            afterwards. Why do we use hands to mix it?
+                            Because it will blend more evenly.
+                        </p>
+                        <p>
+                            We fry our own chilli paste. We add in shrimp,
+                            belachan, etc. Because it complements the oyster cake.
+                        </p>
+                    </details>
+                </div>
+                <figure>
+                    <video src="media/oyster-cake-video.mp4"
+                           width="1280"
+                           height="720"
+                           controls
+                           playsinline
+                           preload="metadata"
+                           poster="images/oyster-cake@2x.jpg"
+                           aria-label="How Fuzhou oyster cakes are made">
+                        <a href="media/oyster-cake-video.mp4">Download the video</a>
+                    </video>
+                    <figcaption>
+                        Fu Zhou Poh Hwa Oyster Cake, Singapore ·
+                        <a href="food.html#video-credit">SETHLUI.com</a>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="container featured">
+            <h2>Featured Dishes</h2>
+            <div class="featured-grid">
+                <article class="card">
+                    <img src="images/fish-ball.jpg"
+                         srcset="images/fish-ball@2x.jpg 2x"
+                         width="640"
+                         height="480"
+                         loading="lazy"
+                         alt="Fish balls in a white bowl with scallions and a soup spoon">
+                    <div class="card-text">
+                        <h3>Fish Balls</h3>
+                        <p>
+                            Bouncy fish balls with a savory pork filling.
+                        </p>
+                        <a href="food.html#fish-ball"
+                           aria-label="Learn More about Fish Balls">
+                            Learn More
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/oyster-cake.jpg"
+                         srcset="images/oyster-cake@2x.jpg 2x"
+                         width="640"
+                         height="406"
+                         loading="lazy"
+                         alt="Three round, golden oyster cakes on a plate with a purple orchid">
+                    <div class="card-text">
+                        <h3>Oyster Cakes</h3>
+                        <p>
+                            Crispy fried cakes filled with oysters and vegetables.
+                        </p>
+                        <a href="food.html#oyster-cake"
+                           aria-label="Learn More about Oyster Cakes">
+                            Learn More
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/taro-paste.jpg"
+                         srcset="images/taro-paste@2x.jpg 2x"
+                         width="640"
+                         height="658"
+                         loading="lazy"
+                         alt="A bowl of smooth taro paste sprinkled with sesame seeds">
+                    <div class="card-text">
+                        <h3>Taro Paste</h3>
+                        <p>
+                            A smooth and sweet dessert made from steamed taro.
+                        </p>
+                        <a href="food.html#taro-paste"
+                           aria-label="Learn More about Taro Paste">
+                            Learn More
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <strong>A Taste of Fuzhou</strong>
+            <nav aria-label="Footer">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="food.html">Food Guide</a>
+                <a href="discover.html">Find Your Dish</a>
+            </nav>
+            <p>© 2026 Langtian Jiang</p>
+            <a href="food.html#credits">Image &amp; video credits</a>
+        </div>
+    </footer>
+</body>
+</html>
